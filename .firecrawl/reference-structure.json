@@ -1,0 +1,62 @@
+{
+ "url": "https://www.fourstripes.com.au/",
+ "title": "Branding and web design agency Perth | Four Stripes",
+ "totalHeight": 5746,
+ "bands": [
+  {
+   "index": 0,
+   "tag": "div",
+   "label": ".underlay-nav__dark",
+   "background": "rgba(0, 0, 0, 0.3)",
+   "offsetTop": 0,
+   "height": 904,
+   "textStart": ""
+  },
+  {
+   "index": 1,
+   "tag": "body",
+   "label": "body",
+   "background": "rgb(248, 247, 245)",
+   "offsetTop": 904,
+   "height": 320,
+   "textStart": ""
+  },
+  {
+   "index": 2,
+   "tag": "section",
+   "label": ".section_home-value",
+   "background": "rgb(23, 23, 23)",
+   "offsetTop": 1224,
+   "height": 1048,
+   "textStart": "Making sure your brand's message isn’t just heard but rememb"
+  },
+  {
+   "index": 3,
+   "tag": "body",
+   "label": "body",
+   "background": "rgb(248, 247, 245)",
+   "offsetTop": 2272,
+   "height": 2544,
+   "textStart": ""
+  },
+  {
+   "index": 4,
+   "tag": "footer",
+   "label": ".section_footer",
+   "background": "rgb(23, 23, 23)",
+   "offsetTop": 4816,
+   "height": 930,
+   "textStart": "Design that feels like you.Strategy that works for you.Got a"
+  }
+ ],
+ "scrollMode": "document",
+ "provenance": {
+  "schemaVersion": "awwwards-capture-provenance-v1",
+  "requestedUrlHash": "419d32ab80e070df4fefc1f4a286b5bc08a1baf339c0875743f14cf386f5e902",
+  "finalUrl": "https://www.fourstripes.com.au/",
+  "capturedAt": 1798441767339,
+  "viewport": "desktop",
+  "settlePolicy": "structure:load",
+  "extractorVersion": 1
+ }
+}
