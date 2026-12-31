@@ -31,3 +31,19 @@ Keep the proposition, both service descriptions, studio introduction and contact
 ## Evidence limits
 
 The desktop still supports the layout and component observations. Mobile breakpoints, hover transitions, animation timing and the complete asset inventory remain unverified for the reference. The orange accent, wireframe studies and LDXR type scale are project choices.
+
+
+## Shared spacing system
+
+Use the spacing variables in app/globals.css: 4, 8, 12, 16, 24, 32, 48 and 64px. Section padding scales from 40 to 72px; section headings use a 24 to 40px gap before content. Studio and process share one section gap on a continuous surface.
+
+Service and process grids use a 16px gap. Service cards use shallow images, 12px horizontal content padding and natural content height. Keep links and buttons at least 44px tall. Avoid auto margins that push buttons down and create empty space.
+
+Mobile layouts retain this scale, safe-area-aware gutters and wrapping text. Review against the installed Vercel web-design-guidelines skill for focus, anchor offsets, touch interaction and reduced motion.
+
+
+## Split-reference adaptation
+
+Visual reference: https://www.fourstripes.com.au/ . Content topics: https://madrasmindworks.com/solution/our-services . The December 31 review used the user-selected split browser view, live desktop token extraction and expertise component measurements. Paper #f8f7f5, ink #171717, approximately 45px gutters at 1440px, 51px editorial display type and 16px body text come from that evidence. LDXR uses a softer citron #e3f29a accent, local abstract artwork and system fonts. Reference imagery, font files, logos, videos and audio are not copied.
+
+The service card grid is replaced by four exclusive panels: Immersive, Digital, Experiences and Enablement. All eleven original services remain in nested disclosures. Ten industry applications use an editorial scrolling rail; descriptions are original and do not claim completed client work. The studio statement replaces unsupported experience statistics and testimonials.
